@@ -1,3 +1,3 @@
-- Home
-- Roadmap
-- Plugins
+- [Home](https://github.com/tarolling/seiri/wiki/Home)
+- [Roadmap](https://github.com/tarolling/seiri/wiki/Roadmap)
+- [Plugins](https://github.com/tarolling/seiri/wiki/Plugins)
