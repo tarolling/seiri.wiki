@@ -1,2 +1,3 @@
-Home
-Roadmap
+- Home
+- Roadmap
+- Plugins
