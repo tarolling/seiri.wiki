@@ -1,3 +1,13 @@
+## Inputs and Outputs
+
+The system shall take user input as a string representing either:
+- A path to a directory containing files
+- A path to a single file
+
+The system shall also accept input to determine whether to output a visualization of the processed files.
+
+The system shall output JSON that contain the following features for each processed file.
+
 ## File Features
 
 The system shall be able to, from each file, extract various information from the file, including:
