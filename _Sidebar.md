@@ -1,3 +1,4 @@
 - [Home](https://github.com/tarolling/seiri/wiki/Home)
 - [Roadmap](https://github.com/tarolling/seiri/wiki/Roadmap)
+- [Requirements](https://github.com/tarolling/seiri/wiki/Requirements)
 - [Plugins](https://github.com/tarolling/seiri/wiki/Plugins)
