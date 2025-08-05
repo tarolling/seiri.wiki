@@ -6,7 +6,7 @@ The system shall take user input as a string representing either:
 
 The system shall also accept input to determine whether to output a visualization of the processed files.
 
-The system shall output JSON that contain the following features for each processed file.
+The system shall output a common format of graph nodes and edges, regardless of parsed language.
 
 ## File Features
 
